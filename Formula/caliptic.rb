@@ -5,21 +5,21 @@
 class Caliptic < Formula
   desc "Caliptic CLI — local agent runtime and management tool for the Caliptic platform"
   homepage "https://github.com/caliptic-org/caliptic"
-  version "0.2.13"
+  version "0.2.14"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/caliptic-org/releases/releases/download/v0.2.13/caliptic-cli-0.2.13-darwin-amd64.tar.gz"
-      sha256 "48bb1bd62748a6891ede6031552c3a524776539b19854ea5063f69f90dc9027c"
+      url "https://github.com/caliptic-org/releases/releases/download/v0.2.14/caliptic-cli-0.2.14-darwin-amd64.tar.gz"
+      sha256 "1c385dd7fdf8ce1945ad76cd2b3cc5c3d4465c4a1646ed69fe937359bb66fc9b"
 
       define_method(:install) do
         bin.install "caliptic"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/caliptic-org/releases/releases/download/v0.2.13/caliptic-cli-0.2.13-darwin-arm64.tar.gz"
-      sha256 "ec1e413470f523acd24d68c600a7256c29dcdf0e39ee798a67bd4a2633dcbfed"
+      url "https://github.com/caliptic-org/releases/releases/download/v0.2.14/caliptic-cli-0.2.14-darwin-arm64.tar.gz"
+      sha256 "8b5f5fe5b4f8c696be13a38a3af152229e9c965d343e4c8676ff13063898e77c"
 
       define_method(:install) do
         bin.install "caliptic"
@@ -29,15 +29,15 @@ class Caliptic < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/caliptic-org/releases/releases/download/v0.2.13/caliptic-cli-0.2.13-linux-amd64.tar.gz"
-      sha256 "d08105f179eaba4b2f8f195994f70f4f1781c597c7317eac7e9daf3b490f5fec"
+      url "https://github.com/caliptic-org/releases/releases/download/v0.2.14/caliptic-cli-0.2.14-linux-amd64.tar.gz"
+      sha256 "afdabc15906cf55d36556e7b0ba3528b6989ac69dc2e1a8bdd7e9f691813cc6e"
       define_method(:install) do
         bin.install "caliptic"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/caliptic-org/releases/releases/download/v0.2.13/caliptic-cli-0.2.13-linux-arm64.tar.gz"
-      sha256 "7b50a522eae95ef479b4966eb6e8954fa2ba6864c1aef1bb7853a56f36e6a126"
+      url "https://github.com/caliptic-org/releases/releases/download/v0.2.14/caliptic-cli-0.2.14-linux-arm64.tar.gz"
+      sha256 "3413fb92afa18de83bacf82cd6b25bd9670938b22e12792005bbe7a44262edc6"
       define_method(:install) do
         bin.install "caliptic"
       end
